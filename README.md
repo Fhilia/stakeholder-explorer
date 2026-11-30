@@ -4,7 +4,7 @@ An interactive browser tool for exploring who gains and who loses when delivery 
 
 Built for a group assignment in ENGR4960J (Global Engineering Ethics).
 
-**Live demo:** https://fhilia.github.io/stakeholder-perspective-explorer/
+**Live demo:** https://fhilia.github.io/stakeholder-explorer/
 
 <!-- Add a screenshot as docs/screenshot.png, then replace this line with: ![Stakeholder Perspective Explorer](docs/screenshot.png) -->
 
